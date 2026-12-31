@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>TennisDatabaseApi</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Tennis Database API</Authors>
+    <Description>Official C# client for the Tennis Database API: tennis results since 1877, live scores, fixtures, rankings, Elo, serve and return statistics, point by point, draws and head to head.</Description>
+    <PackageTags>tennis tennis-api tennis-data tennis-live-scores tennis-statistics tennis-rankings grand-slam elo-rating sports-data sports-api sdk</PackageTags>
+    <PackageProjectUrl>https://tennisdatabaseapi.com</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/TennisDatabaseAPI/csharp-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="TennisDatabaseApi.Tests" />
+  </ItemGroup>
+
+</Project>
